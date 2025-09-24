@@ -1,4 +1,25 @@
 # TodoApp
+📝 To-Do List App (Angular)
+
+A simple and responsive To-Do List web application built with Angular.
+This app allows users to add, edit, and delete tasks, making it a handy tool for task management and productivity.
+
+🚀 Features
+
+✅ Add new tasks
+✏️ Edit existing tasks
+❌ Delete tasks
+💾 Stores tasks in the browser memory (local state)
+📱 Responsive design – works on desktop & mobile
+
+🛠️ Tech Stack
+
+Angular – Frontend framework
+TypeScript– Strongly typed language
+HTML& CSS– UI styling
+
+
+
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.2.
 
@@ -57,3 +78,5 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
